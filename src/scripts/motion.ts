@@ -158,9 +158,9 @@ export function initMotion() {
     tiles.forEach((tile) => {
       tile.addEventListener('mouseenter', () => {
         cur.textContent = t(tile.classList.contains('next-mission') ? 'Iniciar projeto →' : 'Ver missão →');
-        gsap.to(cur, { scale: 1, duration: 0.35, ease: 'back.out(2)', overwrite: true });
+        gsap.to(cur, { scale: 1, duration: 0.35, ease: 'back.out(2)', overwrite: 'auto' });
       });
-      tile.addEventListener('mouseleave', () => gsap.to(cur, { scale: 0, duration: 0.25, ease: 'power2.in', overwrite: true }));
+      tile.addEventListener('mouseleave', () => gsap.to(cur, { scale: 0, duration: 0.25, ease: 'power2.in', overwrite: 'auto' }));
     });
   }
 
