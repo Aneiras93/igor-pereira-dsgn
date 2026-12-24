@@ -422,6 +422,8 @@ a.tile:hover .art img,a.tile:focus-visible .art img{transform:scale(1.05)}
 a.tile:hover .label,a.tile:focus-visible .label{opacity:1}
 a.tile:hover .label b,a.tile:focus-visible .label b{transform:none}
 .tile.next-mission .label{display:none}
+/* two columns: the ninth tile takes the whole last row, so no gap is left beside it */
+@media (min-width:521px) and (max-width:860px){.tile.next-mission{grid-column:1/-1}.tile.next-mission .img{aspect-ratio:8/3}}
 @media (hover:none){.tile .label{opacity:1;background:linear-gradient(to top,rgba(11,11,12,.6),rgba(11,11,12,0) 45%)}.tile .label b{transform:none;font-size:20px}}
 
 /* about */
