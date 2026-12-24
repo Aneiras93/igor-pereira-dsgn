@@ -1,0 +1,538 @@
+{
+ "volt": {
+  "code": "MSN-01",
+  "name": "Volt X1",
+  "cat": "Projeto autoral · Campanha",
+  "meta": [
+   "Projeto autoral",
+   "Campanha",
+   "Key visual",
+   "Mídia exterior"
+  ],
+  "lead": "Projeto autoral: campanha completa de lançamento do VOLT X1, um SUV híbrido premium, a partir do conceito “Vá além do agora”. Identidade e comunicação pensadas para transmitir tecnologia, design, conectividade e eficiência em key visual, mídia digital, tráfego pago, outdoor, mobiliário urbano e revista.",
+  "facts": [
+   [
+    "Tipo",
+    "Projeto autoral"
+   ],
+   [
+    "Conceito",
+    "Vá além do agora"
+   ],
+   [
+    "Ferramentas",
+    "Photoshop, Illustrator, Lightroom"
+   ],
+   [
+    "Peças",
+    "13"
+   ]
+  ],
+  "imgs": [
+   {
+    "src": "img/p/volt/01.webp",
+    "w": 1800,
+    "h": 1200
+   },
+   {
+    "src": "img/p/volt/02.webp",
+    "w": 1080,
+    "h": 1080
+   },
+   {
+    "src": "img/p/volt/03.webp",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "img/p/volt/04.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "img/p/volt/05.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "img/p/volt/06.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "img/p/volt/07.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "img/p/volt/08.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "img/p/volt/09.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "img/p/volt/10.webp",
+    "w": 1800,
+    "h": 600
+   },
+   {
+    "src": "img/p/volt/11.webp",
+    "w": 1774,
+    "h": 887
+   },
+   {
+    "src": "img/p/volt/12.webp",
+    "w": 1536,
+    "h": 1024
+   },
+   {
+    "src": "img/p/volt/13.webp",
+    "w": 1536,
+    "h": 1024
+   }
+  ]
+ },
+ "petly": {
+  "code": "MSN-02",
+  "name": "Petly",
+  "cat": "UX/UI · Campanha",
+  "meta": [
+   "UX/UI",
+   "App mobile",
+   "Campanha"
+  ],
+  "lead": "Aplicativo para tutores de pets, criado como projeto conceitual do estúdio: interface do app e a campanha de divulgação, com key visuals, posts, stories e flyer.",
+  "facts": [
+   [
+    "Tipo",
+    "App mobile conceitual"
+   ],
+   [
+    "Entregas",
+    "UI, KV, social e flyer"
+   ],
+   [
+    "Ferramenta",
+    "Figma"
+   ],
+   [
+    "Peças",
+    "11"
+   ]
+  ],
+  "imgs": [
+   {
+    "src": "img/p/petly/01.webp",
+    "w": 1800,
+    "h": 1291
+   },
+   {
+    "src": "img/p/petly/02.webp",
+    "w": 1800,
+    "h": 1291
+   },
+   {
+    "src": "img/p/petly/03.webp",
+    "w": 1800,
+    "h": 1291
+   },
+   {
+    "src": "img/p/petly/04.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "img/p/petly/05.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "img/p/petly/06.webp",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "img/p/petly/07.webp",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "img/p/petly/08.webp",
+    "w": 1191,
+    "h": 1684
+   },
+   {
+    "src": "img/p/petly/09.webp",
+    "w": 1024,
+    "h": 1536
+   },
+   {
+    "src": "img/p/petly/10.webp",
+    "w": 833,
+    "h": 1800
+   },
+   {
+    "src": "img/p/petly/11.webp",
+    "w": 390,
+    "h": 763
+   }
+  ]
+ },
+ "flora": {
+  "code": "MSN-03",
+  "name": "Flora Cosméticos",
+  "cat": "Estudo de marca",
+  "meta": [
+   "Estudo de marca",
+   "Identidade visual",
+   "Campanha"
+  ],
+  "lead": "Estudo de marca para a Flora Cosmétiques: logo, paleta, tipografia e a campanha de lançamento do Creme Revitalizante, com key visuals, banner e posts.",
+  "facts": [
+   [
+    "Tipo",
+    "Estudo de marca"
+   ],
+   [
+    "Produto",
+    "Creme Revitalizante"
+   ],
+   [
+    "Ferramentas",
+    "Illustrator, Photoshop"
+   ],
+   [
+    "Peças",
+    "09"
+   ]
+  ],
+  "imgs": [
+   {
+    "src": "img/p/flora/01.webp",
+    "w": 1080,
+    "h": 497
+   },
+   {
+    "src": "img/p/flora/02.webp",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "img/p/flora/03.webp",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "img/p/flora/04.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "img/p/flora/05.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "img/p/flora/06.webp",
+    "w": 1800,
+    "h": 698
+   },
+   {
+    "src": "img/p/flora/07.webp",
+    "w": 1800,
+    "h": 1013
+   },
+   {
+    "src": "img/p/flora/08.webp",
+    "w": 1080,
+    "h": 497
+   },
+   {
+    "src": "img/p/flora/09.webp",
+    "w": 1082,
+    "h": 493
+   }
+  ]
+ },
+ "coquetel-burguer": {
+  "code": "MSN-04",
+  "name": "Coquetel Burguer",
+  "cat": "Social media",
+  "meta": [
+   "Social media",
+   "Gastronomia"
+  ],
+  "lead": "Posts e stories para a hamburgueria Coquetel Burguer: rodízio de smash burger, feriados, horários, happy hour, aniversário da casa e Dia dos Namorados.",
+  "facts": [
+   [
+    "Cliente",
+    "Coquetel Burguer"
+   ],
+   [
+    "Segmento",
+    "Hamburgueria"
+   ],
+   [
+    "Técnica",
+    "Manipulação de imagem"
+   ],
+   [
+    "Peças",
+    "11"
+   ]
+  ],
+  "imgs": [
+   {
+    "src": "img/p/coquetel-burguer/01.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "img/p/coquetel-burguer/02.webp",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "img/p/coquetel-burguer/03.webp",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "img/p/coquetel-burguer/04.webp",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "img/p/coquetel-burguer/05.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "img/p/coquetel-burguer/06.webp",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "img/p/coquetel-burguer/07.webp",
+    "w": 1080,
+    "h": 1350
+   },
+   {
+    "src": "img/p/coquetel-burguer/08.webp",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "img/p/coquetel-burguer/09.webp",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "img/p/coquetel-burguer/10.webp",
+    "w": 1012,
+    "h": 1800
+   },
+   {
+    "src": "img/p/coquetel-burguer/11.webp",
+    "w": 1012,
+    "h": 1800
+   }
+  ]
+ },
+ "bruno-franklin": {
+  "code": "MSN-05",
+  "name": "Bruno Franklin",
+  "cat": "Identidade visual · Social media",
+  "meta": [
+   "Projeto experimental",
+   "Logo",
+   "Carrossel"
+  ],
+  "lead": "Projeto experimental para o profissional de educação física e personal trainer Bruno Franklin: logo em quatro versões e um carrossel contínuo que fala de emagrecimento de forma direta, desmistificando alguns pontos e esclarecendo outros, com manipulação de imagem.",
+  "facts": [
+   [
+    "Cliente",
+    "Bruno Franklin"
+   ],
+   [
+    "Tipo",
+    "Projeto experimental"
+   ],
+   [
+    "Entregas",
+    "Logo e carrossel"
+   ],
+   [
+    "Peças",
+    "11"
+   ]
+  ],
+  "imgs": [
+   {
+    "src": "img/p/bruno-franklin/01.webp",
+    "w": 1800,
+    "h": 1273
+   },
+   {
+    "src": "img/p/bruno-franklin/02.webp",
+    "w": 1800,
+    "h": 1256
+   },
+   {
+    "src": "img/p/bruno-franklin/03.webp",
+    "w": 1800,
+    "h": 1274
+   },
+   {
+    "src": "img/p/bruno-franklin/04.webp",
+    "w": 1800,
+    "h": 1256
+   },
+   {
+    "src": "img/p/bruno-franklin/05.webp",
+    "w": 1800,
+    "h": 1800
+   },
+   {
+    "src": "img/p/bruno-franklin/06.webp",
+    "w": 1800,
+    "h": 1800
+   },
+   {
+    "src": "img/p/bruno-franklin/07.webp",
+    "w": 1800,
+    "h": 1800
+   },
+   {
+    "src": "img/p/bruno-franklin/08.webp",
+    "w": 1800,
+    "h": 1800
+   },
+   {
+    "src": "img/p/bruno-franklin/09.webp",
+    "w": 1800,
+    "h": 1800
+   },
+   {
+    "src": "img/p/bruno-franklin/10.webp",
+    "w": 1800,
+    "h": 1800
+   },
+   {
+    "src": "img/p/bruno-franklin/11.webp",
+    "w": 1800,
+    "h": 1800
+   }
+  ]
+ },
+ "fortnite-energy": {
+  "code": "MSN-06",
+  "name": "Fortnite Energy Drink",
+  "cat": "Projeto autoral · Manipulação",
+  "meta": [
+   "Projeto autoral",
+   "Manipulação de imagem"
+  ],
+  "lead": "Projeto autoral: um energético fictício inspirado no Fortnite. A lata tem design vibrante em roxo, azul e vermelho e usa elementos do universo do jogo, como logo, tipografia, skins e armas, em uma composição de manipulação de imagem.",
+  "facts": [
+   [
+    "Tipo",
+    "Projeto autoral"
+   ],
+   [
+    "Técnica",
+    "Manipulação de imagem"
+   ],
+   [
+    "Ferramenta",
+    "Photoshop"
+   ],
+   [
+    "Peças",
+    "01"
+   ]
+  ],
+  "imgs": [
+   {
+    "src": "img/p/fortnite-energy/01.webp",
+    "w": 1012,
+    "h": 1800
+   }
+  ]
+ },
+ "snickers": {
+  "code": "MSN-07",
+  "name": "Snickers Tornado",
+  "cat": "Manipulação de imagem",
+  "meta": [
+   "Manipulação",
+   "Produto"
+  ],
+  "lead": "Snickers Tornado: peça de produto com um redemoinho de chocolate e as barras em movimento, construída em manipulação de imagem.",
+  "facts": [
+   [
+    "Tipo",
+    "Projeto autoral"
+   ],
+   [
+    "Técnica",
+    "Manipulação de imagem"
+   ],
+   [
+    "Ferramenta",
+    "Photoshop"
+   ],
+   [
+    "Peças",
+    "01"
+   ]
+  ],
+  "imgs": [
+   {
+    "src": "img/p/snickers/01.webp",
+    "w": 1080,
+    "h": 1080
+   }
+  ]
+ },
+ "photoshop-vodka": {
+  "code": "MSN-08",
+  "name": "Photoshop Vodka",
+  "cat": "Projeto autoral · Manipulação",
+  "meta": [
+   "Projeto autoral",
+   "Manipulação de imagem",
+   "Embalagem"
+  ],
+  "lead": "Projeto autoral: uma vodka premium fictícia que une a edição de imagem do Photoshop à qualidade de uma destilaria artesanal. Garrafa angular, acabamento prata e paleta em azul, branco e cinza para evocar sofisticação e tecnologia.",
+  "facts": [
+   [
+    "Tipo",
+    "Projeto autoral"
+   ],
+   [
+    "Técnica",
+    "Manipulação de imagem"
+   ],
+   [
+    "Ferramenta",
+    "Photoshop"
+   ],
+   [
+    "Peças",
+    "01"
+   ]
+  ],
+  "imgs": [
+   {
+    "src": "img/p/photoshop-vodka/01.webp",
+    "w": 1440,
+    "h": 1800
+   }
+  ]
+ }
+}
