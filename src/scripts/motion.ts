@@ -135,7 +135,8 @@ export function initMotion() {
   const tiles = $$('.mosaic .tile');
   gsap.set(tiles, { opacity: 0, y: 90 });
   ScrollTrigger.batch(tiles, {
-    start: 'top 92%', once: true,
+    // tiles are measured 90px lower (the y above): +=70 starts them as soon as their real top shows
+    start: 'top bottom+=70', once: true,
     onEnter: (batch) => gsap.to(batch, { opacity: 1, y: 0, duration: 1.05, ease: 'power3.out', stagger: 0.1, overwrite: true }),
   });
   tiles.forEach((tile) => {
