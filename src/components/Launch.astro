@@ -1,0 +1,83 @@
+<section class="band dark pad" id="decolagem">
+  <div class="inner">
+    <h2 class="sec-title rv" style="--d:.08s;font-size:clamp(40px,8vw,128px);max-width:12ch">Da ideia ao projeto</h2>
+    <div class="sec-sub rv" style="--d:.16s">
+      <p>Escolha um ingrediente e embarque. Cada decolagem monta uma arte nova, só sua.</p>
+    </div>
+
+    <div class="launch" id="launch" data-state="idle">
+      <div class="streaks" id="streaks" aria-hidden="true"></div>
+
+      <p class="hint mono" id="launchHint">Escolha um ingrediente para embarcar</p>
+
+      <div class="ingredients" id="ingredients">
+        <div class="ing" style="--x:13%;--y:30%">
+          <button type="button" data-kind="conceito" aria-label="Embarcar com Conceito">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 38l2-8 20-20 6 6-20 20z M28 14l6 6"/></svg>
+          </button>
+          <span class="lbl mono"><b>01</b> Conceito</span>
+        </div>
+        <div class="ing" style="--x:84%;--y:26%">
+          <button type="button" data-kind="cor" aria-label="Embarcar com Cor">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="18" cy="20" r="10"/><circle cx="30" cy="20" r="10"/><circle cx="24" cy="31" r="10"/></svg>
+          </button>
+          <span class="lbl mono"><b>02</b> Cor</span>
+        </div>
+        <div class="ing" style="--x:50%;--y:17%">
+          <button type="button" data-kind="foco" aria-label="Embarcar com Foco">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="14"/><circle cx="24" cy="24" r="5"/><path d="M24 4v8M24 36v8M4 24h8M36 24h8"/></svg>
+          </button>
+          <span class="lbl mono"><b>03</b> Foco</span>
+        </div>
+        <div class="ing" style="--x:27%;--y:58%">
+          <button type="button" data-kind="tipo" aria-label="Embarcar com Tipo">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><text x="24" y="33" text-anchor="middle" font-size="26" font-weight="800" fill="currentColor" stroke="none">Ag</text></svg>
+          </button>
+          <span class="lbl mono"><b>04</b> Tipo</span>
+        </div>
+        <div class="ing" style="--x:73%;--y:58%">
+          <button type="button" data-kind="grade" aria-label="Embarcar com Grade">
+            <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="9" width="13" height="13" fill="currentColor"/><rect x="26" y="9" width="13" height="13"/><rect x="9" y="26" width="13" height="13"/><rect x="26" y="26" width="13" height="13"/></svg>
+          </button>
+          <span class="lbl mono"><b>05</b> Grade</span>
+        </div>
+      </div>
+
+      <div class="count" id="launchCount" aria-hidden="true"></div>
+
+      <div class="pad-ground" aria-hidden="true"><span class="mono">Plataforma 01 · Portão B-04</span></div>
+      <div class="shipw" aria-hidden="true">
+        <svg class="ship" id="ship" viewBox="0 0 100 196" overflow="visible">
+          <g id="flame" opacity="0">
+            <polygon points="36,192 64,192 50,268" fill="#e5232f"/>
+            <polygon points="42,192 58,192 50,236" fill="#f3f1ec"/>
+          </g>
+          <path d="M26 140L6 186l20-8zM74 140l20 46-20-8" />
+          <path d="M50 6C66 34 74 70 74 110v68H26v-68C26 70 34 34 50 6z" fill="#0b0b0c"/>
+          <path d="M26 132h48M26 152h48" stroke="#e5232f"/>
+          <path d="M36 178l-4 14h36l-4-14"/>
+          <circle cx="50" cy="90" r="15" fill="#0b0b0c"/>
+          <circle id="shipWin" cx="50" cy="90" r="10" stroke="#e5232f"/>
+          <circle id="shipGlow" cx="50" cy="90" r="9" fill="#e5232f" stroke="none" opacity="0"/>
+        </svg>
+      </div>
+
+      <div class="result" id="launchResult" hidden>
+        <div class="art" id="launchArt" role="img"></div>
+        <div class="info">
+          <span class="mono" id="resultTag"></span>
+          <h3 id="resultName"></h3>
+          <p id="resultText"></p>
+          <p class="cta-line mono">Quer uma arte assim para a sua marca?</p>
+          <div class="acts">
+            <a class="btn red" href="#contato">Iniciar projeto →</a>
+            <button class="btn" type="button" id="launchAgain">Decolar de novo</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="flash" id="launchFlash" aria-hidden="true"></div>
+      <p class="sr-only" id="launchStatus" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
