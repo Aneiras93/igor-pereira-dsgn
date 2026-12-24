@@ -47,27 +47,33 @@
 
       <div class="pad-ground" aria-hidden="true"><span class="mono">Plataforma 01 · Portão B-04</span></div>
       <div class="shipw" aria-hidden="true">
-        <svg class="ship" id="ship" viewBox="0 0 100 196" overflow="visible">
-          <g id="flame" opacity="0">
-            <polygon points="36,192 64,192 50,268" fill="#e5232f"/>
-            <polygon points="42,192 58,192 50,236" fill="#f3f1ec"/>
-          </g>
-          <path d="M26 140L6 186l20-8zM74 140l20 46-20-8" />
-          <path d="M50 6C66 34 74 70 74 110v68H26v-68C26 70 34 34 50 6z" fill="#0b0b0c"/>
-          <path d="M26 132h48M26 152h48" stroke="#e5232f"/>
-          <path d="M36 178l-4 14h36l-4-14"/>
-          <circle cx="50" cy="90" r="15" fill="#0b0b0c"/>
-          <circle id="shipWin" cx="50" cy="90" r="10" stroke="#e5232f"/>
-          <circle id="shipGlow" cx="50" cy="90" r="9" fill="#e5232f" stroke="none" opacity="0"/>
-        </svg>
+        <!-- Troque public/img/launch/nave.png pela nave final (PNG com fundo transparente, nariz para cima, sem chama).
+             Enquanto o arquivo não existe, a nave desenhada em SVG aparece no lugar. -->
+        <div class="shipbox" id="ship">
+          <img class="shipimg" id="shipImg" src="/img/launch/nave.png" alt="" decoding="async">
+          <svg class="shipfb" viewBox="0 0 100 196" overflow="visible">
+            <path d="M26 140L6 186l20-8zM74 140l20 46-20-8"/>
+            <path d="M50 6C66 34 74 70 74 110v68H26v-68C26 70 34 34 50 6z" fill="#0b0b0c"/>
+            <path d="M26 132h48M26 152h48" stroke="#e5232f"/>
+            <path d="M36 178l-4 14h36l-4-14"/>
+            <circle cx="50" cy="90" r="15" fill="#0b0b0c"/>
+            <circle cx="50" cy="90" r="10" stroke="#e5232f"/>
+          </svg>
+          <span class="shipwin" id="shipWin"><i id="shipGlow"></i></span>
+          <svg class="flame" id="flame" viewBox="0 0 40 80" aria-hidden="true">
+            <polygon points="2,0 38,0 20,78" fill="#e5232f"/>
+            <polygon points="10,0 30,0 20,46" fill="#f3f1ec"/>
+          </svg>
+        </div>
       </div>
 
       <div class="result" id="launchResult" hidden>
-        <div class="art" id="launchArt" role="img"></div>
+        <!-- Troque public/img/launch/arte-final.webp pela arte final (proporção 4:5, por exemplo 1600 x 2000). -->
+        <div class="art" id="launchArt"><img id="launchArtImg" data-src="/img/launch/arte-final.webp" alt="Arte final criada no estúdio" decoding="async"></div>
         <div class="info">
-          <span class="mono" id="resultTag"></span>
-          <h3 id="resultName"></h3>
-          <p id="resultText"></p>
+          <span class="mono">Arte final</span>
+          <h3>Seu projeto, pronto.</h3>
+          <p>Do conceito à arte final. É assim que uma ideia vira projeto.</p>
           <p class="cta-line mono">Quer uma arte assim para a sua marca?</p>
           <div class="acts">
             <a class="btn red" href="#contato">Iniciar projeto →</a>
